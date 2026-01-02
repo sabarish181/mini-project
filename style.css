@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.login-box, .container {
+  background: white;
+  padding: 20px;
+  width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.login-box {
+  width: 350px;
+}
+
+.login-box input, select, button {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+h2 {
+  text-align: center;
+}
+
+input {
+  padding: 8px;
+}
+
+button {
+  background: #243b55;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #141e30;
+}
+
+table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+th, td {
+  border-bottom: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.status-available { color: green; font-weight: bold; }
+.status-issued { color: red; font-weight: bold; }
+
+.logout {
+  margin-top: 15px;
+  background: crimson;
+}

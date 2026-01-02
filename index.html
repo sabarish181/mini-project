@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Management Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box" id="loginBox">
+  <h2>Library Login</h2>
+  <select id="role">
+    <option value="admin">Admin</option>
+    <option value="student">Student</option>
+  </select>
+  <input type="text" id="username" placeholder="Enter Name">
+  <button onclick="login()">Login</button>
+</div>
+
+<div class="container hidden" id="libraryApp">
+  <h2>📚 Library Management Portal</h2>
+
+  <input type="text" id="search" placeholder="Search books..." onkeyup="renderBooks()">
+
+  <div class="admin-only hidden" id="adminPanel">
+    <input type="text" id="bookName" placeholder="Book Name">
+    <input type="text" id="authorName" placeholder="Author">
+    <button onclick="addBook()">Add Book</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Book</th>
+        <th>Author</th>
+        <th>Status</th>
+        <th>Issued To</th>
+        <th>Due Date</th>
+        <th>Fine</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="bookList"></tbody>
+  </table>
+
+  <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
